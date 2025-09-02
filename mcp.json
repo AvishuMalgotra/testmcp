@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "sql-server": {
+      "command": "node",
+      "args": ["./index.js"],
+      "env": {
+        "DB_SERVER": "your-server.database.windows.net",
+        "DB_DATABASE": "your-database-name",
+        "DB_USER": "your-username",
+        "DB_PASSWORD": "your-password",
+        "DB_PORT": "1433",
+        "DB_ENCRYPT": "true",
+        "DB_TRUST_CERT": "false"
+      }
+    }
+  }
+}
